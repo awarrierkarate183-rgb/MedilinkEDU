@@ -36,7 +36,10 @@ export function SiteHeader() {
         </div>
         <nav className="ml-8 hidden h-full items-stretch gap-6 lg:flex" aria-label="Primary">
           {publicNav.map((tab) => {
-            const active = pathname === tab.href || pathname.startsWith(`${tab.href}/`);
+            const active =
+              pathname === tab.href ||
+              pathname.startsWith(`${tab.href}/`) ||
+              (tab.href === "/get-involved" && (pathname === "/news" || pathname.startsWith("/news/")));
             const isOpen = openTab === tab.href;
             return (
               <div

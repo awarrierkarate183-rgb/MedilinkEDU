@@ -7,20 +7,44 @@ const catalog: Record<string, { title: string; body: string }> = {
   },
   users: {
     title: "Users",
-    body: "Advisors and students. Roles are assigned here, never from the browser.",
+    body: "Open Users in the admin menu. That list is the live roster of accounts.",
   },
-  events: { title: "Events", body: "National and chapter events are database-driven. Dates are not hardcoded." },
+  events: {
+    title: "This page is not a third events calendar.",
+    body: "Competition packets and entries live on Competitions. Volunteer days, internships, and hosted program days live on MediLink Events. Use those two tools. Nothing is invented here to fill a third list.",
+  },
   competitions: {
     title: "Open Competitions in the admin menu.",
     body: "Enter results, lock the Legacy roster, publish rankings, and manage the invitational there.",
   },
-  curriculum: { title: "Curriculum", body: "Attach lesson files later. Public titles already exist." },
-  resources: { title: "Resources", body: "Access control: public, member, advisor, admin." },
-  news: { title: "News", body: "Student submissions must be reviewed before they publish." },
-  sponsors: { title: "Sponsors", body: "Do not invent logos or benefits. Publish only approved records." },
-  points: { title: "Points", body: "Administrators see all chapters. Public rankings stay off until the board decides." },
-  reports: { title: "Reports", body: "Organization-level CSV exports when data exists." },
-  audit: { title: "Audit log", body: "Sensitive actions only. Students never see this page." },
+  curriculum: {
+    title: "Curriculum files",
+    body: "Public titles already exist on the website. Lesson files appear here after leadership uploads them. Track 1 Module 1.1 is already on the advisor and student Curriculum pages. This desk stays quiet until more files are attached.",
+  },
+  resources: {
+    title: "Resource library",
+    body: "Guides and templates show up after someone uploads a real file. Access stays public, member, advisor, or admin. Rubrics for Normal and Legacy events are already on Guides.",
+  },
+  news: {
+    title: "News review",
+    body: "Chapter photos go to medi.link.edu@gmail.com first. Accepted pictures appear on the public News pages. This desk will list submissions when a review queue is wired. It will not invent a second school to look busy.",
+  },
+  sponsors: {
+    title: "Approved sponsors",
+    body: "A sponsor row needs a real organization and an approved tier. No logos or dollar amounts are shown until leadership records them. The public Sponsor page already says that.",
+  },
+  points: {
+    title: "Points",
+    body: "Scores land here after administrators enter results on Competitions. Public rankings stay off until the board publishes a season. Empty means no scored season yet.",
+  },
+  reports: {
+    title: "Reports",
+    body: "CSV exports for roster, participation, curriculum, activity, and points appear when those records exist. Use Chapters and Users for the live lists today.",
+  },
+  audit: {
+    title: "Audit log",
+    body: "Sensitive actions only: chapter accept or deny, role changes, and other writes that need a trail. Students never see this page. Rows appear after those actions happen.",
+  },
 };
 
 export default async function AdminSection({

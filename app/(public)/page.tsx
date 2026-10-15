@@ -73,26 +73,35 @@ export default async function HomePage() {
         <div className="container-ml py-20">
           <p className="kicker">How members think</p>
           <h2 className="story-title max-w-2xl">Ask the problem out loud.</h2>
+          <p className="mt-5 max-w-2xl text-lg leading-8 text-navy/80">
+            One goal ties the three lenses together. Leave the meeting able to
+            name the patient, the payer, and the tool. If one of those is
+            missing, the case is not finished.
+          </p>
           <div className="lens-grid mt-12">
             <Link href="/about/lenses" className="block">
               <p className="text-sm font-bold uppercase tracking-[0.14em]">Clinical</p>
               <h3 className="mt-3 text-2xl">Who is affected?</h3>
               <p className="mt-3 max-w-xs text-base leading-7 text-navy/80">
-                Name the condition, the people, and the gap in care.
+                Name the condition, the people, and the gap in care. If you
+                cannot point to a person or a community, you have a theme, not a
+                clinical problem.
               </p>
             </Link>
             <Link href="/about/lenses" className="block">
               <p className="text-sm font-bold uppercase tracking-[0.14em]">Financial</p>
               <h3 className="mt-3 text-2xl">Who pays?</h3>
               <p className="mt-3 max-w-xs text-base leading-7 text-navy/80">
-                Cost, coverage, and whether the idea lasts.
+                Cost, coverage, and whether the idea lasts. A team that cannot
+                say who writes the check has not finished the case.
               </p>
             </Link>
             <Link href="/about/lenses" className="block">
               <p className="text-sm font-bold uppercase tracking-[0.14em]">Technology</p>
               <h3 className="mt-3 text-2xl">What changes access?</h3>
               <p className="mt-3 max-w-xs text-base leading-7 text-navy/80">
-                Records, tools, and infrastructure. Outcome over novelty.
+                Records, tools, and infrastructure. The test is outcome, not
+                novelty. New is not enough.
               </p>
             </Link>
           </div>

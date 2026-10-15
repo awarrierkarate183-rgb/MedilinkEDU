@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/utils";
-import { publicNav } from "@/lib/content/public-nav";
+import { newsSection, publicNav } from "@/lib/content/public-nav";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteUrl();
@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/partner",
     "/sponsor",
     ...publicNav.flatMap((tab) => [tab.href, ...tab.items.map((item) => item.href)]),
+    newsSection.href,
+    ...newsSection.items.map((item) => item.href),
   ];
   return [...new Set(routes)].map((route) => ({
     url: `${base}${route}`,

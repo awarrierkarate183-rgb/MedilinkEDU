@@ -1,12 +1,14 @@
 import { notFound } from "next/navigation";
 import { ArticlePage } from "@/components/public/ArticlePage";
-import { publicNav } from "@/lib/content/public-nav";
+import { navTabByHref } from "@/lib/content/public-nav";
 import { getSectionArticle } from "@/lib/content/section-articles";
 
 export function slugsFor(tabHref: string) {
-  const tab = publicNav.find((item) => item.href === tabHref);
+  const tab = navTabByHref(tabHref);
   if (!tab) return [];
-  return tab.items.map((item) => ({ slug: item.href.slice(tabHref.length + 1) }));
+  return tab.items
+    .filter((item) => item.href.startsWith(`${tabHref}/`))
+    .map((item) => ({ slug: item.href.slice(tabHref.length + 1) }));
 }
 
 export function renderSectionArticle(tabHref: string, slug: string) {

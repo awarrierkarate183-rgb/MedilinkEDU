@@ -14,7 +14,7 @@ export default function GetInvolvedPage() {
       <SectionHub
         tab={navTabByHref("/get-involved")!}
         title="Work with MediLink"
-        lead="Use the Get Involved dropdown for a full path: start a chapter, partner, sponsor, volunteer, send news, or write us."
+        lead="Start a chapter, partner, sponsor, volunteer, write us, or open chapter news. News lives in this section so the top bar stays shorter."
       />
       <PhotoCallout />
     </>

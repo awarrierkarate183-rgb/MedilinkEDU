@@ -42,7 +42,7 @@ export default async function AdvisorCompetitionsPage() {
         <h1 className="text-xl font-semibold">Competitions</h1>
         <p className="mt-2 text-sm text-muted">
           Enter students from the choices they send, submit regular events, and set the Legacy team of four.
-          Event descriptions live on Competition Events. Rubrics live on Resources.
+          Event descriptions live on Event catalog. Rubrics live on Resources.
         </p>
       </section>
       <EventChoiceInbox choices={requested.choices} />

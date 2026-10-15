@@ -5,7 +5,7 @@ const nav = [
   { href: "/portal/advisor", label: "Dashboard" },
   { href: "/portal/advisor/members", label: "Members" },
   { href: "/portal/advisor/chapter", label: "Chapter" },
-  { href: "/portal/advisor/events", label: "Competition Events" },
+  { href: "/portal/advisor/events", label: "Event catalog" },
   { href: "/portal/advisor/competitions", label: "Competitions" },
   { href: "/portal/advisor/medilink-events", label: "MediLink Events" },
   { href: "/portal/advisor/curriculum", label: "Curriculum" },
@@ -20,7 +20,7 @@ const nav = [
 const mobileNav = [
   { href: "/portal/advisor", label: "Home" },
   { href: "/portal/advisor/members", label: "Members" },
-  { href: "/portal/advisor/events", label: "Comp Events" },
+  { href: "/portal/advisor/events", label: "Catalog" },
   { href: "/portal/advisor/submissions", label: "Tasks" },
   { href: "/portal/advisor/settings", label: "More" },
 ];

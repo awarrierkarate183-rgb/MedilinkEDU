@@ -72,7 +72,7 @@ export function CompetitionEventGuide({ audience }: { audience: "advisor" | "stu
   return (
     <div className="space-y-8">
       <section className="rounded-[var(--radius)] bg-white p-5">
-        <h1 className="text-xl font-semibold">Competition Events</h1>
+        <h1 className="text-xl font-semibold">Event catalog</h1>
         <p className="mt-2 text-sm text-muted">
           This page explains the catalog. It does not enter students. Rubrics and point systems live on
           Resources. {audience === "advisor"

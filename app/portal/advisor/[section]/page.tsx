@@ -14,7 +14,7 @@ const catalog: Record<
   },
   reports: {
     title: "Reports",
-    body: "Roster, participation, curriculum, activity, points, and project summaries export as CSV when records exist.",
+    body: "CSV exports for roster, participation, curriculum, activity, points, and projects appear when this chapter has those records. Use Members, Competitions, and Points for the live lists today. This page will not invent a spreadsheet.",
   },
 };
 

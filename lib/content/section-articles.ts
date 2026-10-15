@@ -94,6 +94,13 @@ export const sectionArticles: SectionArticle[] = [
         ],
       },
       {
+        heading: "The goal that ties them together",
+        body: [
+          "A finished case can name the patient, the payer, and the tool in the same breath. Clinical without money is a poster. Money without a patient is a spreadsheet. A tool with no user is a demo.",
+          "That is the habit MediLink trains. One problem, three questions, one written tradeoff. Members do not pick a favorite lens and ignore the other two.",
+        ],
+      },
+      {
         heading: "How the lenses show up later",
         body: [
           "Track 4 and the competition packets force the same three questions under a clock. A pitch that forgets the payer fails The Sovereign Ledger. A hearing that forgets the patient fails The Janus Protocol. The names change. The habit does not.",
@@ -720,7 +727,7 @@ export const sectionArticles: SectionArticle[] = [
       {
         heading: "One desk for partners and chapters",
         body: [
-          "The News tab holds the album, the send-photos rules, and the review path. Get Involved only points you there so a partner and a chapter officer use the same desk.",
+          "Chapter news now lives under Get Involved. The News pages still hold the album, the send-photos rules, and the review path so a partner and a chapter officer use the same desk.",
           "Send a sharp photo, a real school name, a city, and one sentence about the frame. Ask the people in the picture first.",
         ],
       },
@@ -887,6 +894,37 @@ export const sectionArticles: SectionArticle[] = [
           "Write again only if you have a clearer caption or a better file. Do not send the same picture five times. Leadership will not invent a second school to keep the homepage busy while yours is in review.",
         ],
       },
+    ],
+  },
+  {
+    href: "/medilink-events/how-it-works",
+    title: "How members ask in",
+    lead: "A listing is not a signup form. Here is the path from a published opening to a reply.",
+    blocks: [
+      {
+        heading: "What appears first",
+        body: [
+          "An administrator publishes a MediLink-wide listing, or an advisor adds one that only their chapter can see. If nobody has published a seat, the board stays empty. We will not invent a volunteer day, internship, or research project to fill the page.",
+        ],
+      },
+      {
+        heading: "How a member reaches us",
+        body: [
+          "Read the listing. Write medi.link.edu@gmail.com. Put the listing name in the subject. Say your school, your role in the chapter, and what you are asking for.",
+          "Do not send a password, a portal screenshot, or another student's email list. If the listing names a different contact, use that address instead.",
+        ],
+      },
+      {
+        heading: "What happens next",
+        body: [
+          "Leadership reads the note and checks that the seat is still open. You get a reply if there is a next step. Silence on the public site does not mean the email was ignored. It means nothing is posted until someone is actually placed.",
+          "Advisors can also see MediLink-wide listings in the advisor portal. Chapter-only listings never appear on this public board.",
+        ],
+      },
+    ],
+    actions: [
+      { href: "/contact", label: "Write MediLink" },
+      { href: "/medilink-events", label: "Back to listings", variant: "outline" },
     ],
   },
   {

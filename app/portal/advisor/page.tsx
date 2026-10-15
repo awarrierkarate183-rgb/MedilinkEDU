@@ -72,11 +72,11 @@ export default async function AdvisorDashboard() {
         <div className="mb-3 flex items-end justify-between gap-3">
           <h2 className="text-lg font-semibold">Upcoming events</h2>
           <Link href="/portal/advisor/events" className="text-sm font-semibold">
-            Open competition events
+            Open event catalog
           </Link>
         </div>
         {!data?.upcoming.length ? (
-          <PortalEmpty title="No dated chapter events yet" body="The official catalog is on Competition Events. Student choices and entries land on Competitions." />
+          <PortalEmpty title="No dated chapter events yet" body="The official catalog is on Event catalog. Student choices and entries land on Competitions." />
         ) : (
           <ul className="space-y-2">
             {data.upcoming.map((event) => (

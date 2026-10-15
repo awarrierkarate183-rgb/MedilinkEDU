@@ -5,7 +5,6 @@ const nav = [
   { href: "/portal/admin", label: "Dashboard" },
   { href: "/portal/admin/chapters", label: "Chapters" },
   { href: "/portal/admin/users", label: "Users" },
-  { href: "/portal/admin/events", label: "Events" },
   { href: "/portal/admin/competitions", label: "Competitions" },
   { href: "/portal/admin/medilink-events", label: "MediLink Events" },
   { href: "/portal/admin/guides", label: "Guides" },

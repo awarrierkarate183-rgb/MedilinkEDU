@@ -140,13 +140,14 @@ export const publicNav: NavTab[] = [
     kicker: "Openings",
     blurb: "Volunteer by region, MediLink-hosted events, internships, and research seats. MediLink-wide listings reach every chapter.",
     items: [
+      { href: "/medilink-events/how-it-works", label: "How to ask in", blurb: "See a listing, write MediLink, wait for a reply. Nothing is automatic.", group: "The process", icon: "review" },
       { href: "/medilink-events/volunteer", label: "Volunteer by region", blurb: "Openings grouped by region when MediLink publishes them.", group: "Ways to help", icon: "volunteer" },
       { href: "/medilink-events/events", label: "MediLink events", blurb: "Workshops and program days MediLink hosts.", group: "Ways to help", icon: "calendar" },
       { href: "/medilink-events/internships", label: "Internships", blurb: "Internships MediLink opens or passes through.", group: "Seats we open", icon: "star" },
       { href: "/medilink-events/research", label: "Research", blurb: "Research opportunities MediLink gives out.", group: "Seats we open", icon: "book" },
     ],
     resources: [
-      { href: "/medilink-events/volunteer", label: "Volunteer", icon: "volunteer" },
+      { href: "/medilink-events/how-it-works", label: "How to ask in", icon: "review" },
       { href: "/portal", label: "Portal Login", icon: "portal" },
       { href: "/contact", label: "Contact", icon: "contact" },
     ],
@@ -155,41 +156,44 @@ export const publicNav: NavTab[] = [
     href: "/get-involved",
     label: "Get Involved",
     kicker: "Work with us",
-    blurb: "Schools, partners, sponsors, volunteers, and people with real news to send.",
+    blurb: "Start a chapter, partner, volunteer, or send chapter news. News lives here so the bar stays shorter.",
     items: [
       { href: "/get-involved/start-a-chapter", label: "Start a chapter", blurb: "The path from interest to an accepted high school chapter.", group: "Ways in", icon: "start" },
       { href: "/get-involved/partner", label: "Partner", blurb: "Hospitals, payers, health-tech, universities, and community groups.", group: "Ways in", icon: "partner" },
       { href: "/get-involved/sponsor", label: "Sponsor", blurb: "Approved tiers only. No invented benefits.", group: "Ways in", icon: "sponsor" },
       { href: "/get-involved/volunteer", label: "Volunteer", blurb: "Mentors and judges back the student offices. They do not replace them.", group: "Help the work", icon: "volunteer" },
-      { href: "/get-involved/send-news", label: "Send news and photos", blurb: "Pictures and write-ups of work that actually happened.", group: "Help the work", icon: "photo" },
       { href: "/get-involved/contact", label: "Contact", blurb: "Write MediLink in Charlotte, North Carolina.", group: "Help the work", icon: "contact" },
+      { href: "/news", label: "Chapter news", blurb: "The album from accepted chapters. More photos after review.", group: "Chapter news", icon: "photo" },
+      { href: "/news/send-photos", label: "Send photos", blurb: "What to shoot, what to write, and how to send it.", group: "Chapter news", icon: "news" },
+      { href: "/news/how-review-works", label: "How review works", blurb: "A form is a request, not an automatic post.", group: "Chapter news", icon: "review" },
     ],
     resources: [
       { href: "/start-a-chapter", label: "Start a Chapter", icon: "start" },
-      { href: "/get-involved/partner", label: "Partner with MediLink", icon: "partner" },
+      { href: "/news", label: "Chapter news", icon: "photo" },
       { href: "/contact", label: "Write us", icon: "contact" },
     ],
   },
-  {
-    href: "/news",
-    label: "News",
-    kicker: "The desk",
-    blurb: "Chapter photographs and highlights after review. Nothing fake gets posted.",
-    items: [
-      { href: "/news/photos", label: "Chapter photos", blurb: "The current album from accepted chapters.", group: "On the desk", icon: "photo" },
-      { href: "/news/send-photos", label: "Send your photos", blurb: "What to shoot, what to write, and how to send it.", group: "On the desk", icon: "news" },
-      { href: "/news/how-review-works", label: "How review works", blurb: "A form is a request, not an automatic post.", group: "On the desk", icon: "review" },
-      { href: "/news/what-we-run", label: "What we can run", blurb: "Meetings, service, prep days, and honest project updates.", group: "What runs", icon: "check" },
-      { href: "/news/what-we-will-not-run", label: "What we will not run", blurb: "No invented schools, no private data, no fake placements.", group: "What runs", icon: "block" },
-      { href: "/news/after-you-send", label: "After you send", blurb: "What happens while a submission sits with leadership.", group: "What runs", icon: "clock" },
-    ],
-    resources: [
-      { href: "/news/photos", label: "Chapter photos", icon: "photo" },
-      { href: "/news/send-photos", label: "Send photos", icon: "news" },
-      { href: "/contact", label: "Contact", icon: "contact" },
-    ],
-  },
 ];
+
+export const newsSection: NavTab = {
+  href: "/news",
+  label: "News",
+  kicker: "The desk",
+  blurb: "Chapter photographs and highlights after review. Nothing fake gets posted.",
+  items: [
+    { href: "/news/photos", label: "Chapter photos", blurb: "The current album from accepted chapters.", group: "On the desk", icon: "photo" },
+    { href: "/news/send-photos", label: "Send your photos", blurb: "What to shoot, what to write, and how to send it.", group: "On the desk", icon: "news" },
+    { href: "/news/how-review-works", label: "How review works", blurb: "A form is a request, not an automatic post.", group: "On the desk", icon: "review" },
+    { href: "/news/what-we-run", label: "What we can run", blurb: "Meetings, service, prep days, and honest project updates.", group: "What runs", icon: "check" },
+    { href: "/news/what-we-will-not-run", label: "What we will not run", blurb: "No invented schools, no private data, no fake placements.", group: "What runs", icon: "block" },
+    { href: "/news/after-you-send", label: "After you send", blurb: "What happens while a submission sits with leadership.", group: "What runs", icon: "clock" },
+  ],
+  resources: [
+    { href: "/news/photos", label: "Chapter photos", icon: "photo" },
+    { href: "/news/send-photos", label: "Send photos", icon: "news" },
+    { href: "/get-involved", label: "Get involved", icon: "start" },
+  ],
+};
 
 export function navGroups(tab: NavTab) {
   const seen: string[] = [];
@@ -203,11 +207,12 @@ export function navGroups(tab: NavTab) {
 }
 
 export function navTabByHref(href: string) {
+  if (href === "/news" || href.startsWith("/news/")) return newsSection;
   return publicNav.find((tab) => href === tab.href || href.startsWith(`${tab.href}/`));
 }
 
 export function navItemByHref(href: string) {
-  for (const tab of publicNav) {
+  for (const tab of [...publicNav, newsSection]) {
     const item = tab.items.find((entry) => entry.href === href);
     if (item) return { tab, item };
   }

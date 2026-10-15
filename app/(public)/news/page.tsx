@@ -16,7 +16,7 @@ export default function NewsPage() {
       <SectionHub
         tab={navTabByHref("/news")!}
         title="Chapter photos. Real meetings. Send yours."
-        lead="Use the News dropdown for send rules, review, and what we will not invent. The album below is from accepted chapters."
+        lead="Chapter news now sits under Get Involved. Use this desk for send rules, review, and what we will not invent. The album below is from accepted chapters."
       >
         <PhotoCallout />
         <section className="band">
