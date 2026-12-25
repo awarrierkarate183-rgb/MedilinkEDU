@@ -1,12 +1,12 @@
 ﻿import Link from "next/link";
 import { ButtonLink } from "@/components/ui/Button";
+import { HomeHeroPhotos } from "@/components/public/HomeHeroPhotos";
 import { chapterPhotos } from "@/lib/content/news";
 import { CONTACT_EMAIL, photoEmailHref } from "@/lib/content/forms";
 
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  const welcome = chapterPhotos[0];
   const table = chapterPhotos[1];
   const service = chapterPhotos[4];
 
@@ -35,10 +35,7 @@ export default async function HomePage() {
               </ButtonLink>
             </div>
           </div>
-          <figure>
-            <img src={welcome.src} alt={welcome.alt} className="home-photo home-photo--hero" />
-            <figcaption className="home-caption">{welcome.caption}</figcaption>
-          </figure>
+          <HomeHeroPhotos />
         </div>
       </section>
 
