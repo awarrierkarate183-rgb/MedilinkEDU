@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { chapterPhotos } from "@/lib/content/news";
 
-const SLIDE_SECONDS = 3;
+const SLIDE_SECONDS = 4;
 const CYCLE_SECONDS = SLIDE_SECONDS * chapterPhotos.length;
 
 export function HomeHeroPhotos() {
