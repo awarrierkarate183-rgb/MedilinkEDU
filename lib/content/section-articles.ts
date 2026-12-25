@@ -773,7 +773,7 @@ export const sectionArticles: SectionArticle[] = [
       {
         heading: "What you are looking at",
         body: [
-          "The News overview holds the rotating album. Ravenwood High School sent meeting photos (a welcome slide, table conversation, printed materials) and later a service project (packed bags and hygiene kits). Student names are not listed.",
+          "The News overview holds the rotating album. Ravenwood High School sent meeting photos: a welcome slide, table conversation, and printed materials. NCSSM Morganton sent photos from Menstrual Movement in Morganton. Student names are not listed.",
           "More photos appear after review. This page will not invent a second school to make the album look bigger.",
         ],
       },

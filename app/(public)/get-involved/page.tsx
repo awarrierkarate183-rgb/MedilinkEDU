@@ -23,8 +23,8 @@ export default function GetInvolvedPage() {
             <p className="kicker">From the chapter</p>
             <h2 className="story-title">Service that already happened.</h2>
             <p className="mt-5 max-w-md text-lg leading-8 text-muted">
-              Ravenwood packed bags and hygiene kits. Meeting photos and service
-              photos both live on News after review.
+              Menstrual Movement in Morganton at NCSSM Morganton. Meeting photos
+              and service photos both live on News after review.
             </p>
           </div>
           <figure>

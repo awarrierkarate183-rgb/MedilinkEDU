@@ -16,27 +16,27 @@ export const chapterPhotos = [
   },
   {
     src: "/news/lake-norman-service-listen.png",
-    alt: "Ravenwood High School MediLink members standing in a hall while an adult packs bags at a table",
-    caption: "Ravenwood High School. Members listen while bags are packed.",
+    alt: "Members standing in a hall while bags are packed at Menstrual Movement in Morganton at NCSSM Morganton",
+    caption: "Menstrual Movement in Morganton at NCSSM Morganton",
   },
   {
     src: "/news/lake-norman-service-group.png",
-    alt: "Ravenwood High School MediLink members standing behind a table of packed paper bags",
-    caption: "Ravenwood High School. The chapter with packed donation bags.",
+    alt: "Members standing behind packed paper bags at Menstrual Movement in Morganton at NCSSM Morganton",
+    caption: "Menstrual Movement in Morganton at NCSSM Morganton",
   },
   {
     src: "/news/lake-norman-service-pack.png",
-    alt: "Ravenwood High School MediLink members packing bags at a long table",
-    caption: "Ravenwood High School. Members packing bags at a service table.",
+    alt: "Members packing bags at a table at Menstrual Movement in Morganton at NCSSM Morganton",
+    caption: "Menstrual Movement in Morganton at NCSSM Morganton",
   },
   {
     src: "/news/lake-norman-service-kits.png",
-    alt: "Ravenwood High School MediLink members packing hygiene supplies into paper bags",
-    caption: "Ravenwood High School. Members packing hygiene kits.",
+    alt: "Members packing supplies into paper bags at Menstrual Movement in Morganton at NCSSM Morganton",
+    caption: "Menstrual Movement in Morganton at NCSSM Morganton",
   },
   {
     src: "/news/lake-norman-service-adults.png",
-    alt: "A Ravenwood High School MediLink member standing with two adults at a service project",
-    caption: "Ravenwood High School. A member with adults at the service project.",
+    alt: "A member standing with two adults at Menstrual Movement in Morganton at NCSSM Morganton",
+    caption: "Menstrual Movement in Morganton at NCSSM Morganton",
   },
 ] as const;
