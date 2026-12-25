@@ -33,7 +33,7 @@ export function NewsGallery() {
           <p className="tab-heading text-2xl text-white">{photo.caption}</p>
         </div>
       </div>
-      <div className="grid gap-3 p-4 md:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 p-4 md:grid-cols-4">
         {chapterPhotos.map((item, index) => (
           <button
             key={item.src}

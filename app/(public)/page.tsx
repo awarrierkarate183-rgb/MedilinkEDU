@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export default async function HomePage() {
   const welcome = chapterPhotos[0];
   const table = chapterPhotos[1];
-  const review = chapterPhotos[2];
+  const service = chapterPhotos[4];
 
   return (
     <>
@@ -142,8 +142,8 @@ export default async function HomePage() {
             </div>
           </div>
           <figure>
-            <img src={review.src} alt={review.alt} className="home-photo home-photo--meet" />
-            <figcaption className="home-caption">{review.caption}</figcaption>
+            <img src={service.src} alt={service.alt} className="home-photo home-photo--meet" />
+            <figcaption className="home-caption">{service.caption}</figcaption>
           </figure>
         </div>
       </section>

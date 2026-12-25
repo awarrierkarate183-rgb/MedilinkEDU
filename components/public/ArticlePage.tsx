@@ -13,8 +13,10 @@ export type ArticleBlock = {
 };
 
 function heroFor(href: string) {
-  const root = `/${href.split("/").filter(Boolean)[0] || ""}`;
-  return root === "/news" ? chapterPhotos[0].src : undefined;
+  if (href === "/news" || href.startsWith("/news/")) return chapterPhotos[0].src;
+  if (href === "/medilink-events") return chapterPhotos[4].src;
+  if (href === "/medilink-events/volunteer") return chapterPhotos[6].src;
+  return undefined;
 }
 
 function linkContactEmail(text: string) {
