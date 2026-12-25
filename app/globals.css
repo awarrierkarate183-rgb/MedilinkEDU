@@ -354,6 +354,56 @@ h3 {
   object-fit: cover;
 }
 
+.home-caption-cycle {
+  position: relative;
+  min-height: 2.6rem;
+  margin-top: 0.85rem;
+}
+
+.home-caption-cycle .home-caption {
+  position: absolute;
+  inset: 0;
+  margin-top: 0;
+}
+
+.home-photo-slide {
+  opacity: 0;
+  animation: home-photo-fade var(--home-photo-cycle, 24s) linear infinite;
+}
+
+.home-photo-slide--first {
+  opacity: 1;
+}
+
+.home-photo-slide--first.home-photo-slide {
+  animation-name: home-photo-fade-first;
+}
+
+@keyframes home-photo-fade-first {
+  0%,
+  10% {
+    opacity: 1;
+  }
+  14%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes home-photo-fade {
+  0% {
+    opacity: 0;
+  }
+  3%,
+  10% {
+    opacity: 1;
+  }
+  14%,
+  100% {
+    opacity: 0;
+  }
+}
+
 .home-photo--meet {
   min-height: 26rem;
   box-shadow: 16px 16px 0 var(--gold);
@@ -771,11 +821,18 @@ h3 {
   .hero-network line,
   .click-here,
   .news-photo,
-  .photo-callout-glow {
+  .photo-callout-glow,
+  .home-photo-slide {
     animation: none !important;
     transition: none !important;
   }
   .news-photo--on {
     transform: none;
+  }
+  .home-photo-slide {
+    opacity: 0;
+  }
+  .home-photo-slide--first {
+    opacity: 1;
   }
 }
